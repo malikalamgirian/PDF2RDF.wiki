@@ -1,3 +1,3 @@
 Welcome to the PDF2RDF wiki!
 
-wait for updates.
+Updates coming soon.
